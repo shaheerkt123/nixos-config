@@ -61,8 +61,7 @@
   # Nh helper
   programs.nh = {
     enable = true;
-    clean.enable = true;
-    clean.extraArgs = "--keep-since 4d --keep 3";
+    clean.enable = false;
     flake = "/home/shaheer/nixos-config";
   };
 
@@ -126,7 +125,7 @@
 
   # Android SDK
   android-sdk = {
-    enable = true;
+    enable = false;
     path = "${config.xdg.dataHome}/Android";
     packages = sdkPkgs: with sdkPkgs; [
       cmdline-tools-11-0
@@ -233,7 +232,7 @@
       '';
     })
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.antigravity-cli
-    inputs.clin.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # inputs.clin.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Applications
     discord
@@ -275,6 +274,7 @@
     gopls
     python3
     yarn
-    jdk25
+    jq
+    brave
   ];
 }
