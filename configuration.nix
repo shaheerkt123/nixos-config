@@ -33,6 +33,15 @@
   };
 
   # Hardware & Kernel
+  systemd.services.disable-cpu-boost = {
+    description = "Disable CPU Boost";
+    wantedBy = [ "multi-user.target" ];
+
+    serviceConfig = {
+      Type = "oneshot";
+      ExecStart = "${pkgs.bash}/bin/bash -c 'echo 0 > /sys/devices/system/cpu/cpufreq/boost'";
+    };
+  };
   hardware.enableRedistributableFirmware = true;
   hardware.graphics = {
     enable = true;
