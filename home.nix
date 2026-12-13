@@ -35,7 +35,7 @@
     settings = {
       user = {
         name = "shaheer";
-        email = "shaheerkt123@users.noreply.github.com";
+        email = "shaheerkt1234@gmail.com";
       };
       init.defaultBranch = "main";
       commit.gpgSign = true;
