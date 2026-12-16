@@ -119,6 +119,7 @@
   };
 
   stylix = {
+    enableReleaseChecks = false;
     targets.waybar.enable = false;
     targets.fuzzel.enable = false;
   };

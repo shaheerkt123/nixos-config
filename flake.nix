@@ -29,7 +29,10 @@
     kickstart-nix-nvim.url = "github:shaheerkt123/nixvim-config";
     zen-browser.url = "github:youwen5/zen-browser-flake";
     prismlauncher-cracked.url = "github:Diegiwg/PrismLauncher-Cracked";
-    stylix.url = "github:danth/stylix";
+    stylix = {
+      url = "github:nix-community/stylix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     clin.url = "github:reekta92/clin-rs";
   };
 
